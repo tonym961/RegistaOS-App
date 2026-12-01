@@ -1,6 +1,6 @@
 {
-  "version_code": 198,
-  "version_name": "0.12.182",
-  "apk_url": "https://github.com/tonym961/RegistaOS-App/releases/download/v0.12.182/registaos-0.12.182.apk",
-  "notes": "Chiamare dalla chat, con tre strade al posto di una: col cellulare (parte dal tuo numero), col PBX (squilla il client 3CX che hai sul telefono e poi compone il cliente, che vede il numero dell'azienda e la chiamata resta nel registro) e con WhatsApp. Ogni voce compare solo se quella strada c'è davvero: con il centralino spento resta quello che c'era, cioè il telefono e i due link via internet. La strada WhatsApp si accende in Gestione quando c'è una linea configurata. Dal telefono la chiamata col PBX apre l'app del centralino col numero già pronto, composto come lo comporrebbe una persona."
+  "version_code": 199,
+  "version_name": "0.12.183",
+  "apk_url": "https://github.com/tonym961/RegistaOS-App/releases/download/v0.12.183/registaos-0.12.183.apk",
+  "notes": "Centro Report nell'app: come e' andato il periodo, con clienti e tecnici. Fiscale: il PDF del rapporto adesso chiede il permesso. Gestione: un token che OSM non conosce piu' lo dice, invece di sembrare collegato."
 }
