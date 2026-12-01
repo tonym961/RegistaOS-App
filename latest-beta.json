@@ -1,6 +1,6 @@
 {
-  "version_code": 199,
-  "version_name": "0.12.183",
-  "apk_url": "https://github.com/tonym961/RegistaOS-App/releases/download/v0.12.183/registaos-0.12.183.apk",
-  "notes": "Centro Report nell'app: come e' andato il periodo, con clienti e tecnici. Fiscale: il PDF del rapporto adesso chiede il permesso. Gestione: un token che OSM non conosce piu' lo dice, invece di sembrare collegato."
+  "version_code": 200,
+  "version_name": "0.12.184",
+  "apk_url": "https://github.com/tonym961/RegistaOS-App/releases/download/v0.12.184/registaos-0.12.184.apk",
+  "notes": "Centro Report: i tre confronti col periodo prima erano sbagliati (dicevano sempre un aumento, in verde) e la reperibilita' contava anche il fuori orario. Gestione: chi e' disattivato non risulta piu' «rotto», e chi ha un token che OSM non conosce ha di nuovo come farselo rifare."
 }
